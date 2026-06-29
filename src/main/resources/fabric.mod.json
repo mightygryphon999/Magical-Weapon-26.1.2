@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "magical-weapons",
+	"version": "${version}",
+	"name": "Magical Weapons",
+	"description": "Mod implementing some insanely powerful and hard to get weapons with long lost magical properties!",
+	"authors": [
+		"Testudio Studios"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC-BY-NC",
+	"icon": "assets/magical-weapons/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"studiostestudio.magicalweapons.MagicalWeapons"
+		],
+		"fabric-datagen": [
+			"studiostestudio.magicalweapons.MagicalWeaponsDataGenerator"
+		],
+		"client": [
+			"studiostestudio.magicalweapons.MagicalWeaponsModClient"
+		]
+	},
+	"mixins": [
+		"magical-weapons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
